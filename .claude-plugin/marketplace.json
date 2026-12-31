@@ -1,0 +1,7 @@
+{
+  "name": "project-alpha",
+  "owner": { "name": "RC" },
+  "plugins": [
+    { "name": "project-alpha", "source": "./", "description": "Project Alpha" }
+  ]
+}
